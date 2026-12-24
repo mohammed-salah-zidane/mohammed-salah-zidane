@@ -1,0 +1,2 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="realtime"><style>.still{display:none}@media (prefers-reduced-motion:reduce){.move{display:none}.still{display:inline}}</style><defs></defs><path fill="none" stroke="#2a2622" stroke-width="2.4" d="M3 26H13L18 12L26 38L31 20L34 26H45"/>
+<path fill="none" stroke="#0f7b69" stroke-width="2.6" pathLength="100" stroke-dasharray="16 84" d="M3 26H13L18 12L26 38L31 20L34 26H45"><animate attributeName="stroke-dashoffset" values="100;0" dur="2.6s" repeatCount="indefinite" /></path></svg>

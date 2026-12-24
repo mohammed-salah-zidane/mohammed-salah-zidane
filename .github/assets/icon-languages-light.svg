@@ -1,0 +1,2 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="languages"><style>.still{display:none}@media (prefers-reduced-motion:reduce){.move{display:none}.still{display:inline}}</style><defs></defs><circle fill="none" stroke="#2a2622" stroke-width="2.4" cx="24" cy="24" r="19"/><path fill="none" stroke="#2a2622" stroke-width="2.4" d="M5 24H43"/>
+<ellipse fill="none" stroke="#0f7b69" stroke-width="2.6" cx="24" cy="24" rx="9" ry="19"><animate attributeName="rx" values="19;0;19" dur="7s" repeatCount="indefinite" /></ellipse></svg>

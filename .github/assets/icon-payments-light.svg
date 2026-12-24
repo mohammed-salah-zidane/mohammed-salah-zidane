@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="payments"><style>.still{display:none}@media (prefers-reduced-motion:reduce){.move{display:none}.still{display:inline}}</style><defs></defs><path fill="none" stroke="#2a2622" stroke-width="2.4" d="M4 14H32V38H4ZM4 21H32M9 31H17"/>
+<path fill="none" stroke="#0f7b69" stroke-width="2.6" d="M37 20Q41 26 37 32"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.4s" repeatCount="indefinite" /></path>
+<path fill="none" stroke="#0f7b69" stroke-width="2.6" d="M41.5 16Q48 26 41.5 36"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.4s" repeatCount="indefinite" begin="0.4s"/></path></svg>
