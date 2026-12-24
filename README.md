@@ -42,7 +42,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./.github/assets/pockito-phone-dark.svg">
   <source media="(max-width: 600px)" srcset="./.github/assets/pockito-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/pockito-dark.svg">
-  <img width="100%" src="./.github/assets/pockito-light.svg" alt="Pockito, the AI expense tracker that acts, not just answers. The six ways to capture spending circle its wallet on three levels: Apple Pay and bank texts closest, then voice and receipts, then typing by hand and import. 24 languages, 17 widgets, 50+ banks. On iPhone, Android and the Mac.">
+  <img width="100%" src="./.github/assets/pockito-light.svg" alt="Pockito, the AI expense tracker that acts, not just answers. Its features circle the wallet on three rings: Apple Pay, bank texts, voice and receipts; then the assistant, subscriptions, repeating and net worth; then zakat, gold prices, entries by hand and import. 24 languages, 17 widgets, 1,000+ banks. On iPhone, Android and the Mac.">
 </picture>
 </p>
 
@@ -57,7 +57,8 @@
 
 - **Architecture.** Modular Swift packages: `Domain`, `Data`, the features and the design system. MVVM with SwiftUI and the Observation framework, NavigationStack routing, the repository pattern, dependency injection, and async/await throughout.
 - **AI chatbot.** A natural-language interface on the OpenAI API with function calling and structured outputs. It creates budgets, logs bills and answers spending questions, with full **Egyptian Arabic dialect** support.
-- **Capture.** On-device receipt OCR (Vision), voice tracking (Speech), a bank-SMS parser covering **50+ banks**, and Apple Pay capture through Shortcuts and App Intents.
+- **Capture.** On-device receipt OCR (Vision), voice tracking (Speech), a bank-SMS parser with 54 banks and wallets built in and AI for the rest, and Apple Pay capture through Shortcuts and App Intents. **1,000+ banks** and 200+ wallets to pick from, across 104 countries.
+- **Beyond expenses.** Bills, subscriptions and expected income in one Repeating tab, your net worth, a zakat calculator and gold prices.
 - **System integrations.** **17 widgets** for the Home Screen, 6 for the Lock Screen and 3 Control Center buttons, with interactive controls and *"Hey Siri, log expense"*. Spending is drawn with Swift Charts.
 - **Privacy first.** Sign in to keep your devices in sync, or use Incognito Mode with no account and your data stored on the phone, with CryptoKit encryption and biometric authentication. Backups go to your own iCloud Drive or Google Drive. No bank login. No data sharing.
 - **Localization.** String Catalogs (`.xcstrings`) in 24 languages, with right-to-left support.
@@ -111,7 +112,7 @@ The areas where I have shipped real production iOS. I personally architected and
 
 On-device Vision for receipt OCR, Speech for voice tracking, Foundation Models, Apple Intelligence, Core ML, the OpenAI API with function calling and structured outputs, and the Claude API.
 
-**Shipped:** the Pockito AI chatbot, which speaks the Egyptian Arabic dialect; Mentor AI at Quiet; a bank-SMS parser covering 50+ banks.
+**Shipped:** the Pockito AI chatbot, which speaks the Egyptian Arabic dialect; Mentor AI at Quiet; a bank-SMS parser with 54 banks and wallets built in and AI for the rest.
 
 </td>
 <td width="50%" valign="top">
