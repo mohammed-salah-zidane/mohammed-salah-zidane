@@ -42,7 +42,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./.github/assets/pockito-phone-dark.svg">
   <source media="(max-width: 600px)" srcset="./.github/assets/pockito-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/pockito-dark.svg">
-  <img width="100%" src="./.github/assets/pockito-light.svg" alt="Pockito, the AI expense tracker that acts, not just answers. The six ways to capture spending circle its wallet like planets: bank texts and Apple Pay closest, then voice and receipts, then typing by hand and import. 24 languages, 17 widgets, 50+ banks. On iPhone, Android and the Mac.">
+  <img width="100%" src="./.github/assets/pockito-light.svg" alt="Pockito, the AI expense tracker that acts, not just answers. The six ways to capture spending circle its wallet on three levels: Apple Pay and bank texts closest, then voice and receipts, then typing by hand and import. 24 languages, 17 widgets, 50+ banks. On iPhone, Android and the Mac.">
 </picture>
 </p>
 
